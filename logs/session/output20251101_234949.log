@@ -1,0 +1,188 @@
+Server CFG Path :  cfg/server_cfg.ini
+Entry List Path :  cfg/entry_list.ini
+Assetto Corsa Dedicated Server v1.15
+Protocol version: 202
+2025-11-01 23:49:49.3520631 +0100 CET m=+0.005262200
+Num CPU: 16
+LOCAL IP 0: fe80::912b:9fe2:f5c3:c3d1%Ethernet 3
+LOCAL IP 1: 192.168.0.100
+Using cfg path:  cfg/server_cfg.ini
+Car list:
+_bmw_m3_e30_
+Client interval HZ: 18
+WARNING: pitstop window needs a valid range
+WARNING: RESULT_SCREEN_TIME was less of 30secs or not found, setting to default: 10secs
+WARNING: RACE_OVER_TIME was less of 30secs or not found, setting to default: 30secs
+WARNING: MAX_CONTACTS_PER_KM was 0 or not found, setting to default: 5
+MAX_BALLAST_KG was empty, setting to 100Kg
+AUTH_PLUGIN_ADDRESS 
+TRACK=ks_red_bull_ring
+CARS=["bmw_m3_e30"]
+SESSION: Hotlap
+TYPE=PRACTICE
+TIME=0
+LAPS=0
+OPEN=1
+WAIT TIME=0
+
+WARNING: practice session with Time=0 ignored
+DynamicTrack: first session, resetting grip
+Trying to load DRS zones from: content/tracks/ks_red_bull_ring/data/drs_zones.ini
+open content/tracks/ks_red_bull_ring/data/drs_zones.ini: The system cannot find the path specified.
+Weather update. Ambient: 20 Road: 26 Graphics: 3_clear
+Wind update. Speed: 0 Direction: 0
+CHECKSUM: system/data/surfaces.ini=41949b9f7045cad2af3f5eb951d170a9
+WARNING: Cannot open file  content/tracks/ks_red_bull_ring/data/surfaces.ini  for checksum, the client check will be disabled for this file
+ACD CHECKSUM:7770c53907d4161c63db9e7f9c97a96b
+Loading blacklist
+Opening entry list:  cfg/entry_list.ini
+Found car  CAR_0
+CAR: 0 bmw_m3_e30 (0) [Open Slot 1 []] Open Slot 1 [] 0 Ballast: 0 kg
+CAR: 0 bmw_m3_e30 (0) [Open Slot 1 []] Open Slot 1 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_1
+CAR: 1 bmw_m3_e30 (1) [Open Slot 2 []] Open Slot 2 [] 0 Ballast: 0 kg
+CAR: 1 bmw_m3_e30 (1) [Open Slot 2 []] Open Slot 2 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_2
+CAR: 2 bmw_m3_e30 (2) [Open Slot 3 []] Open Slot 3 [] 0 Ballast: 0 kg
+CAR: 2 bmw_m3_e30 (2) [Open Slot 3 []] Open Slot 3 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_3
+CAR: 3 bmw_m3_e30 (3) [Open Slot 4 []] Open Slot 4 [] 0 Ballast: 0 kg
+CAR: 3 bmw_m3_e30 (3) [Open Slot 4 []] Open Slot 4 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_4
+CAR: 4 bmw_m3_e30 (4) [Open Slot 5 []] Open Slot 5 [] 0 Ballast: 0 kg
+CAR: 4 bmw_m3_e30 (4) [Open Slot 5 []] Open Slot 5 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_5
+CAR: 5 bmw_m3_e30 (5) [Open Slot 6 []] Open Slot 6 [] 0 Ballast: 0 kg
+CAR: 5 bmw_m3_e30 (5) [Open Slot 6 []] Open Slot 6 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_6
+CAR: 6 bmw_m3_e30 (6) [Open Slot 7 []] Open Slot 7 [] 0 Ballast: 0 kg
+CAR: 6 bmw_m3_e30 (6) [Open Slot 7 []] Open Slot 7 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_7
+CAR: 7 bmw_m3_e30 (7) [Open Slot 8 []] Open Slot 8 [] 0 Ballast: 0 kg
+CAR: 7 bmw_m3_e30 (7) [Open Slot 8 []] Open Slot 8 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_8
+CAR: 8 bmw_m3_e30 (8) [Open Slot 9 []] Open Slot 9 [] 0 Ballast: 0 kg
+CAR: 8 bmw_m3_e30 (8) [Open Slot 9 []] Open Slot 9 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_9
+CAR: 9 bmw_m3_e30 (9) [Open Slot 10 []] Open Slot 10 [] 0 Ballast: 0 kg
+CAR: 9 bmw_m3_e30 (9) [Open Slot 10 []] Open Slot 10 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_10
+CAR: 10 bmw_m3_e30 (10) [Open Slot 11 []] Open Slot 11 [] 0 Ballast: 0 kg
+CAR: 10 bmw_m3_e30 (10) [Open Slot 11 []] Open Slot 11 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_11
+CAR: 11 bmw_m3_e30 (11) [Open Slot 12 []] Open Slot 12 [] 0 Ballast: 0 kg
+CAR: 11 bmw_m3_e30 (11) [Open Slot 12 []] Open Slot 12 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_12
+CAR: 12 bmw_m3_e30 (12) [Open Slot 13 []] Open Slot 13 [] 0 Ballast: 0 kg
+CAR: 12 bmw_m3_e30 (12) [Open Slot 13 []] Open Slot 13 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_13
+CAR: 13 bmw_m3_e30 (13) [Open Slot 14 []] Open Slot 14 [] 0 Ballast: 0 kg
+CAR: 13 bmw_m3_e30 (13) [Open Slot 14 []] Open Slot 14 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_14
+CAR: 14 bmw_m3_e30 (14) [Open Slot 15 []] Open Slot 15 [] 0 Ballast: 0 kg
+CAR: 14 bmw_m3_e30 (14) [Open Slot 15 []] Open Slot 15 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_15
+CAR: 15 bmw_m3_e30 (15) [Open Slot 16 []] Open Slot 16 [] 0 Ballast: 0 kg
+CAR: 15 bmw_m3_e30 (15) [Open Slot 16 []] Open Slot 16 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_16
+CAR: 16 bmw_m3_e30 (16) [Open Slot 17 []] Open Slot 17 [] 0 Ballast: 0 kg
+CAR: 16 bmw_m3_e30 (16) [Open Slot 17 []] Open Slot 17 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_17
+CAR: 17 bmw_m3_e30 (17) [Open Slot 18 []] Open Slot 18 [] 0 Ballast: 0 kg
+CAR: 17 bmw_m3_e30 (17) [Open Slot 18 []] Open Slot 18 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Random seed: 339088346
+Starting TCP listener at port 9600
+Session has 0 laps, will not save json
+Server looping
+Opening entry list:  cfg/entry_list.ini
+Starting HTTP server on port  8081
+Found car  CAR_0
+CAR: 0 bmw_m3_e30 (0) [Open Slot 1 []] Open Slot 1 [] 0 Ballast: 0 kg
+CAR: 0 bmw_m3_e30 (0) [Open Slot 1 []] Open Slot 1 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_1
+CAR: 1 bmw_m3_e30 (1) [Open Slot 2 []] Open Slot 2 [] 0 Ballast: 0 kg
+CAR: 1 bmw_m3_e30 (1) [Open Slot 2 []] Open Slot 2 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_2
+CAR: 2 bmw_m3_e30 (2) [Open Slot 3 []] Open Slot 3 [] 0 Ballast: 0 kg
+CAR: 2 bmw_m3_e30 (2) [Open Slot 3 []] Open Slot 3 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_3
+CAR: 3 bmw_m3_e30 (3) [Open Slot 4 []] Open Slot 4 [] 0 Ballast: 0 kg
+CAR: 3 bmw_m3_e30 (3) [Open Slot 4 []] Open Slot 4 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_4
+CAR: 4 bmw_m3_e30 (4) [Open Slot 5 []] Open Slot 5 [] 0 Ballast: 0 kg
+CAR: 4 bmw_m3_e30 (4) [Open Slot 5 []] Open Slot 5 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_5
+CAR: 5 bmw_m3_e30 (5) [Open Slot 6 []] Open Slot 6 [] 0 Ballast: 0 kg
+CAR: 5 bmw_m3_e30 (5) [Open Slot 6 []] Open Slot 6 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_6
+CAR: 6 bmw_m3_e30 (6) [Open Slot 7 []] Open Slot 7 [] 0 Ballast: 0 kg
+CAR: 6 bmw_m3_e30 (6) [Open Slot 7 []] Open Slot 7 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_7
+CAR: 7 bmw_m3_e30 (7) [Open Slot 8 []] Open Slot 8 [] 0 Ballast: 0 kg
+CAR: 7 bmw_m3_e30 (7) [Open Slot 8 []] Open Slot 8 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_8
+CAR: 8 bmw_m3_e30 (8) [Open Slot 9 []] Open Slot 9 [] 0 Ballast: 0 kg
+CAR: 8 bmw_m3_e30 (8) [Open Slot 9 []] Open Slot 9 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_9
+CAR: 9 bmw_m3_e30 (9) [Open Slot 10 []] Open Slot 10 [] 0 Ballast: 0 kg
+CAR: 9 bmw_m3_e30 (9) [Open Slot 10 []] Open Slot 10 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_10
+CAR: 10 bmw_m3_e30 (10) [Open Slot 11 []] Open Slot 11 [] 0 Ballast: 0 kg
+CAR: 10 bmw_m3_e30 (10) [Open Slot 11 []] Open Slot 11 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_11
+CAR: 11 bmw_m3_e30 (11) [Open Slot 12 []] Open Slot 12 [] 0 Ballast: 0 kg
+CAR: 11 bmw_m3_e30 (11) [Open Slot 12 []] Open Slot 12 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_12
+CAR: 12 bmw_m3_e30 (12) [Open Slot 13 []] Open Slot 13 [] 0 Ballast: 0 kg
+CAR: 12 bmw_m3_e30 (12) [Open Slot 13 []] Open Slot 13 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_13
+CAR: 13 bmw_m3_e30 (13) [Open Slot 14 []] Open Slot 14 [] 0 Ballast: 0 kg
+CAR: 13 bmw_m3_e30 (13) [Open Slot 14 []] Open Slot 14 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_14
+CAR: 14 bmw_m3_e30 (14) [Open Slot 15 []] Open Slot 15 [] 0 Ballast: 0 kg
+CAR: 14 bmw_m3_e30 (14) [Open Slot 15 []] Open Slot 15 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_15
+CAR: 15 bmw_m3_e30 (15) [Open Slot 16 []] Open Slot 16 [] 0 Ballast: 0 kg
+CAR: 15 bmw_m3_e30 (15) [Open Slot 16 []] Open Slot 16 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_16
+CAR: 16 bmw_m3_e30 (16) [Open Slot 17 []] Open Slot 17 [] 0 Ballast: 0 kg
+CAR: 16 bmw_m3_e30 (16) [Open Slot 17 []] Open Slot 17 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini
+Found car  CAR_17
+CAR: 17 bmw_m3_e30 (17) [Open Slot 18 []] Open Slot 18 [] 0 Ballast: 0 kg
+CAR: 17 bmw_m3_e30 (17) [Open Slot 18 []] Open Slot 18 [] 0 Restrictor: 0
+Fixed setup from entry list:bmw_e30_hotlap_fixed.ini

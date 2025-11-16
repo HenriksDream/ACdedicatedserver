@@ -1,0 +1,8 @@
+panic: runtime error: invalid memory address or nil pointer dereference
+[signal 0xc0000005 code=0x0 addr=0x8 pc=0x5ceeb0]
+
+goroutine 1 [running]:
+main.NextSession()
+	i:/Manu/Documents/kunosprivate/go/src/acServer/ac_server.go:976 +0x170
+main.main()
+	i:/Manu/Documents/kunosprivate/go/src/acServer/ac_server.go:311 +0x7f8
